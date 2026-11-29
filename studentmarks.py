@@ -19,7 +19,7 @@ def calculate_result(name, marks):
 
 if __name__ == "__main__":
     name = sys.argv[1]
-    marks = [int(x) for x in sys.argv[2:7]]
+    marks =sys.argv[2]
 
     total, percentage, result, eligibility = calculate_result(name, marks)
 
